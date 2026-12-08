@@ -91,11 +91,12 @@ All copy lives in the components, next to the layout it belongs to:
 | Home intro and service cards | `components/Main/Services/ServiceSection.js` |
 | Scrolling tagline | `components/Main/Marquee.js` |
 | Maintenance and Full Cleaning details | `components/Main/Services/ServiceDetailsSectionDesktop.js` |
-| Plan prices and perks | `components/Main/Services/PlanPricingSection.js` |
-| What To Expect accordion | `components/Main/Services/WhatToExpectSection.js` |
+| Plan prices, perks and payment schedule | `components/Main/Services/PlanPricingSection.js` |
+| What To Expect accordion, including Billing & Payments | `components/Main/Services/WhatToExpectSection.js` |
 | Call or text / Email buttons | `components/Main/Services/servicePageStyles.js` (`ContactButtons`) |
 | About Us story, fun facts and brands | `components/Main/AboutUs/AboutUs.js` |
 | Footer contact details and hours | `components/Footer/Footer.js` |
+| Contact form fields and the Web3Forms access key | `components/Main/Contact/Contact.js` |
 
 How the content behaves:
 
@@ -103,8 +104,15 @@ How the content behaves:
   us a text" link uses `sms:` to open a new message.
 - **Lists drive the layout.** Service cards, plans, fun facts and accordion items are arrays at the top of their
   files, so adding or reordering one is a one-line change.
+- **Plans are billed every 4 weeks.** Everyone pays once every 28 days, which covers 2 visits every other week or
+  4 weekly visits. Each plan in `PlanPricingSection.js` sets its number of `payments`, and the visit totals are
+  worked out from it (payments × 2 or × 4). Plan names (Three, Six and Twelve Month) are approximate; the visit
+  count is what the plan covers.
 - **The accordion takes one or more paragraphs.** An item's `text` can be a string or an array of paragraphs, and
   `showContactButtons` adds the Call or text / Email buttons under it.
+- **Contact form messages go through Web3Forms.** The access key in `Contact.js` is public by design: it can only
+  send to the inbox set up in the Web3Forms dashboard, which is where to change the address messages go to. A hidden
+  `botcheck` field catches spam bots.
 
 ---
 
@@ -120,10 +128,16 @@ How the content behaves:
   - Pop colors for cards and stickers: `pop-sky` (#5cc8ff), `pop-aqua` (#b8eef9), `pop-periwinkle` (#a9b8ff) and
     `pop-cobalt` (#2f6bff). Stickers always use a different color from the card they sit on.
 - **Fonts:** `font-fraunces` and `font-mulish`.
+- **Type sizes:** headings, card titles, intro paragraphs, prices and the scrolling tagline are one size smaller on
+  phones and step up from `md:`. Page body text and form fields stay at 16px, which also keeps iPhones from zooming
+  into the form. The footer is more compact on phones, with 14px details and 12px small print.
 - **Shapes:** thick deep blue borders with offset shadows, rounded cards, and a wavy edge where sections meet. The
   wave overlaps the next section by 1px so no hairline gap shows on high-density screens.
-- **Spacing:** a 24px side gutter on phones and 48px from `sm:` up, 56px between sections on phones and 96px from
-  `md:` up, and 24px card padding on phones (32px from `md:`).
+- **Spacing:**
+  - A 24px side gutter on phones and 48px from `sm:` up, 56px between sections on phones and 96px from `md:` up,
+    and 24px card padding on phones (32px from `md:`).
+  - The footer keeps an even rhythm: 16px between its sections on phones, and the same space above and below the
+    divider (20px on phones, 24px from `md:`).
 - **Breakpoints:**
   - `xs:` 375px, `sm:` 500px, `md:` 768px, `lg:` 1024px, `xl:` 1280px and `1xl:` 1476px (the content width).
   - `sm:` starts at 500px, earlier than Tailwind's default, so check layouts between 500px and 640px.
