@@ -37,7 +37,7 @@ export const SectionHeading = ({ eyebrow, children }) => (
     )}>
       {eyebrow}
     </p>
-    <h2 className={classnames('mt-4 font-fraunces font-wonky font-bold text-3xl md:text-4xl text-rexine-blue')}>
+    <h2 className={classnames('mt-4 font-fraunces font-wonky font-bold text-2xl md:text-4xl text-rexine-blue')}>
       {children}
     </h2>
     <Wave className={classnames('w-24 mt-3')} />

@@ -56,12 +56,12 @@ export const ServiceSection = () => {
       )}>
         <div className={classnames('xl:col-span-3')}>
           <Wave className={classnames('w-28 mb-6')} />
-          <p className={classnames('font-fraunces font-wonky text-2xl md:text-3xl xl:text-4xl leading-snug')}>
+          <p className={classnames('font-fraunces font-wonky text-xl md:text-3xl xl:text-4xl leading-snug')}>
             At Rexine Spa Care, we specialize in ensuring your spa experience is as{' '}
             <span className={classnames('px-1 rounded-lg bg-pop-aqua')}>relaxing and worry-free</span>
             {' '}as possible.
           </p>
-          <p className={classnames('mt-6 font-mulish text-lg md:text-xl text-medium-blue')}>
+          <p className={classnames('mt-6 font-mulish text-base md:text-xl text-medium-blue')}>
             With extensive field experience and training in a variety of spa sanitation options including
             FROG @ease, Soft Soak, bromine, chlorine, and more. We are equipped to handle all your spa care needs
             with expertise and precision.
@@ -76,7 +76,7 @@ export const ServiceSection = () => {
       <section className={classnames(
         'rexine-spa-care-home-services max-w-(--breakpoint-1xl) mx-auto px-6 sm:px-12 pb-14 md:pb-24'
       )}>
-        <h2 className={classnames('mb-10 font-fraunces font-wonky font-bold text-3xl md:text-4xl text-rexine-blue')}>
+        <h2 className={classnames('mb-10 font-fraunces font-wonky font-bold text-2xl md:text-4xl text-rexine-blue')}>
           Our Services <span aria-hidden="true" className={classnames('text-pop-cobalt')}>✹</span>
         </h2>
         <ul className={classnames('grid gap-x-10 gap-y-14 md:grid-cols-2 xl:grid-cols-4')}>
@@ -95,7 +95,7 @@ export const ServiceSection = () => {
                 'absolute z-10 -top-8 left-6 w-16 h-16',
                 stickerTilt(Sticker)
               )} />
-              <h3 className={classnames('mb-3 font-fraunces font-wonky font-bold text-2xl')}>
+              <h3 className={classnames('mb-3 font-fraunces font-wonky font-bold text-xl md:text-2xl')}>
                 {title}
               </h3>
               <p className={classnames('font-mulish text-base md:text-lg')}>
@@ -119,7 +119,7 @@ export const ServiceSection = () => {
           />
           <p className={classnames(
             'relative',
-            'font-fraunces font-wonky font-semibold text-2xl md:text-3xl leading-tight'
+            'font-fraunces font-wonky font-semibold text-xl md:text-3xl leading-tight'
           )}>
             We believe that a clean spa is a <span className={classnames('text-pop-aqua italic')}>happy</span> spa.
             <br className={classnames('hidden md:block')} />

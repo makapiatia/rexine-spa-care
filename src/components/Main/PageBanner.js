@@ -23,7 +23,7 @@ export const PageBanner = ({ title, description, children }) => (
         </div>
         {/* Banners without extra content get the same bottom space as those with buttons */}
         <div className={classnames(!children && 'pb-8')}>
-          <h1 className={classnames('font-fraunces font-wonky font-bold text-4xl md:text-5xl text-deep-blue')}>
+          <h1 className={classnames('font-fraunces font-wonky font-bold text-3xl md:text-5xl text-deep-blue')}>
             {title}
           </h1>
           <p className={classnames('max-w-xl mt-2 mx-auto font-mulish text-deep-blue')}>

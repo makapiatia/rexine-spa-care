@@ -2,9 +2,9 @@ import React from 'react';
 import classnames from 'tailwindcss-classnames';
 import { Bubbles, darkOutline } from '../Main/Stickers';
 
-const headingClassName = classnames('font-fraunces font-wonky font-semibold text-2xl text-white');
+const headingClassName = classnames('font-fraunces font-wonky font-semibold text-lg md:text-2xl text-white');
 
-const detailClassName = classnames('text-lg text-light-blue font-mulish font-medium');
+const detailClassName = classnames('text-sm md:text-lg text-light-blue font-mulish font-medium');
 
 // Thicker lines on standard screens keep the small badge readable; high-density screens get the original line art
 const trexBadgeMaskImage = 'image-set(url(/trex-badge-bold.png) 1x, url(/trex-badge.png) 2x)';
@@ -37,7 +37,7 @@ export const Footer = () => {
           vectorEffect="non-scaling-stroke"
         />
       </svg>
-      <div className={classnames('relative overflow-hidden px-6 sm:px-12 pt-8 pb-10 bg-rexine-blue')}>
+      <div className={classnames('relative overflow-hidden px-6 sm:px-12 pt-6 pb-5 md:pt-8 md:pb-10 bg-rexine-blue')}>
         <Bubbles outline={darkOutline} className={classnames(
           'absolute hidden sm:block right-6 top-4 w-20 md:w-28',
           'opacity-90',
@@ -45,7 +45,7 @@ export const Footer = () => {
         )} />
 
         <div className={classnames('relative max-w-(--breakpoint-1xl) mx-auto')}>
-          <div className={classnames('grid gap-10 md:grid-cols-2')}>
+          <div className={classnames('grid gap-4 md:gap-10 md:grid-cols-2')}>
             <div className={classnames('flex flex-col gap-1')}>
               <p className={headingClassName}>Call or text us</p>
               <a href='tel:+1623-282-2530' className={classnames('w-fit hover:text-white', detailClassName)}>
@@ -54,7 +54,7 @@ export const Footer = () => {
               <a href='sms:+16232822530' className={classnames('w-fit hover:text-white', detailClassName)}>
                 Send us a text <span aria-hidden="true">➚</span>
               </a>
-              <p className={classnames('pt-4', headingClassName)}>Drop us a line</p>
+              <p className={classnames('pt-3 md:pt-5', headingClassName)}>Drop us a line</p>
               <a href='mailto:info@rexinespacare.com' className={classnames('w-fit hover:text-white', detailClassName)}>
                 info@rexinespacare.com
               </a>
@@ -70,9 +70,9 @@ export const Footer = () => {
           </div>
 
           <div className={classnames(
-            'flex items-end justify-between gap-6 mt-12 pt-6',
+            'flex items-start justify-between gap-6 mt-5 md:mt-6 pt-5 md:pt-6',
             'border-t-2 border-light-blue/30',
-            'font-mulish text-light-blue'
+            'font-mulish text-sm md:text-base text-light-blue'
           )}>
             <div className={classnames('flex flex-col gap-2')}>
               <div className={classnames('flex flex-row gap-2')}>
@@ -90,7 +90,7 @@ export const Footer = () => {
                   Privacy Policy
                 </a>
               </div>
-              <p className={classnames('italic text-sm')}>
+              <p className={classnames('italic text-xs md:text-sm')}>
                 © Rexine Spa Care LLC 2023
               </p>
             </div>

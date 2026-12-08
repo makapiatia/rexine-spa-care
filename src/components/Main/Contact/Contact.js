@@ -51,14 +51,14 @@ const cardClassName = classnames(
     'rounded-3xl border-4 border-deep-blue shadow-[6px_6px_0_var(--color-deep-blue)] bg-white'
 );
 
-const headingClassName = classnames('font-fraunces font-wonky font-bold text-3xl md:text-4xl text-rexine-blue');
+const headingClassName = classnames('font-fraunces font-wonky font-bold text-2xl md:text-4xl text-rexine-blue');
 
 const labelClassName = classnames('block mb-1 font-mulish font-extrabold uppercase tracking-wider text-sm');
 
 const inputClassName = classnames(
     'w-full px-4 py-3',
     'rounded-2xl border-2 focus:border-deep-blue bg-extra-light-blue focus:bg-white',
-    'font-mulish text-lg placeholder:text-deep-blue/70',
+    'font-mulish text-base md:text-lg placeholder:text-deep-blue/70',
     'transition'
 );
 
@@ -89,7 +89,7 @@ const ContactLayout = ({ children }) => (
                     'rexine-spa-care-service-area-card flex flex-col pt-6 md:pt-8',
                     cardClassName
                 )}>
-                    <h2 className={classnames('mb-4 text-2xl md:text-3xl', headingClassName)}>Service Area</h2>
+                    <h2 className={classnames('mb-4', headingClassName)}>Service Area</h2>
                     <ServiceArea />
                 </div>
             </div>
@@ -182,7 +182,7 @@ export const Contact = () => {
                     <h2 ref={thankYouHeadingRef} tabIndex={-1} className={headingClassName}>
                         Thank You!
                     </h2>
-                    <p className={classnames('mt-3 font-mulish font-medium text-xl')}>
+                    <p className={classnames('mt-3 font-mulish font-medium text-lg md:text-xl')}>
                         We will be in contact as soon as possible!
                     </p>
                 </div>

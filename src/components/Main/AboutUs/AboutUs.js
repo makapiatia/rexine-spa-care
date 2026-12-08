@@ -101,11 +101,11 @@ export const AboutUs = () => {
             )}>
               Our Story
             </p>
-            <h2 className={classnames('mt-4 font-fraunces font-wonky font-bold text-3xl md:text-4xl text-rexine-blue')}>
+            <h2 className={classnames('mt-4 font-fraunces font-wonky font-bold text-2xl md:text-4xl text-rexine-blue')}>
               Over a decade of spa know-how
             </h2>
             <Wave className={classnames('w-24 mt-3')} />
-            <p className={classnames('mt-6 font-mulish text-lg md:text-xl leading-relaxed')}>
+            <p className={classnames('mt-6 font-mulish text-base md:text-xl leading-relaxed')}>
               At Rexine Spa Care, our lead technician brings{' '}
               <span className={classnames('px-1 rounded-lg bg-pop-aqua')}>well over a decade of experience</span>
               {' '}in spa service and sales. Along the way he's built up a working knowledge of spa chemicals,
@@ -134,7 +134,7 @@ export const AboutUs = () => {
                 )} />
                 <p className={classnames(
                   'font-fraunces font-wonky font-bold',
-                  stat.length > 3 ? 'text-4xl' : 'text-6xl'
+                  stat.length > 3 ? 'text-3xl md:text-4xl' : 'text-5xl md:text-6xl'
                 )}>
                   {stat}
                 </p>
@@ -146,7 +146,7 @@ export const AboutUs = () => {
 
         <section className={classnames('rexine-spa-care-about-brands')}>
           <SectionHeading eyebrow="Know-How">Brands We Know</SectionHeading>
-          <p className={classnames('max-w-3xl mx-auto mt-6 text-center font-mulish text-lg md:text-xl')}>
+          <p className={classnames('max-w-3xl mx-auto mt-6 text-center font-mulish text-base md:text-xl')}>
             He's worked with a wide range of spa brands and has taken part in factory and vendor training
             programs along the way, and he keeps learning as new equipment and best practices come out.
             Brands he knows well include:
@@ -191,7 +191,7 @@ export const AboutUs = () => {
             'relative flex flex-col md:flex-row md:items-center md:justify-between gap-5 px-6 py-6 md:px-8'
           )}>
             <div>
-              <p className={classnames('font-fraunces font-wonky font-semibold text-2xl')}>
+              <p className={classnames('font-fraunces font-wonky font-semibold text-xl md:text-2xl')}>
                 Ready to dive in?
               </p>
               <p className={classnames('mt-1 font-mulish text-white')}>

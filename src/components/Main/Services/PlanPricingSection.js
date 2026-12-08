@@ -45,12 +45,12 @@ const featuredPlanIndex = plans.findIndex((plan) => plan.badge);
 
 const PriceTile = ({ price, frequency, totalVisits, visitsPerPayment }) => (
   <div className={classnames('px-4 py-5 rounded-2xl border-2 border-deep-blue bg-white')}>
-    <p className={classnames('font-fraunces font-wonky font-bold text-5xl xl:text-6xl')}>
+    <p className={classnames('font-fraunces font-wonky font-bold text-4xl md:text-5xl xl:text-6xl')}>
       {price}{' '}
-      <span className={classnames('block mt-1 text-xl')}>every 4 weeks</span>
+      <span className={classnames('block mt-1 text-lg md:text-xl')}>every 4 weeks</span>
     </p>
     <p className={classnames('mt-3 text-sm font-bold uppercase tracking-wider')}>{frequency}</p>
-    <p className={classnames('text-lg font-bold')}>{totalVisits} visits total</p>
+    <p className={classnames('text-base md:text-lg font-bold')}>{totalVisits} visits total</p>
     <p className={classnames('text-sm text-medium-blue')}>{visitsPerPayment} visits per payment</p>
   </div>
 );
@@ -100,7 +100,7 @@ export const PlanPricingSection = () => {
                 {badge}
               </p>
             )}
-            <h3 className={classnames('font-fraunces font-wonky font-bold text-2xl md:text-3xl')}>
+            <h3 className={classnames('font-fraunces font-wonky font-bold text-xl md:text-3xl')}>
               {name}
             </h3>
             {perk && (
@@ -121,7 +121,7 @@ export const PlanPricingSection = () => {
         'rounded-3xl border-4 border-deep-blue bg-white',
         'font-mulish text-deep-blue text-center'
       )}>
-        <h3 className={classnames('font-fraunces font-wonky font-bold text-2xl')}>
+        <h3 className={classnames('font-fraunces font-wonky font-bold text-xl md:text-2xl')}>
           How visits & payments work
         </h3>
         <p className={classnames('mt-2 text-base md:text-lg')}>

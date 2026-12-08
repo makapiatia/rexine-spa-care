@@ -26,7 +26,7 @@ const cardClassName = classnames(
     'rounded-3xl border-4 border-deep-blue shadow-[6px_6px_0_var(--color-deep-blue)]'
 );
 
-const priceClassName = classnames('font-fraunces font-wonky font-bold text-5xl md:text-6xl');
+const priceClassName = classnames('font-fraunces font-wonky font-bold text-4xl md:text-6xl');
 
 const ChecklistItem = ({ children, sparkleFill }) => (
     <li className={classnames('flex items-start gap-3')}>
@@ -52,7 +52,7 @@ export const ServiceDetailsSectionDesktop = () => {
                 >
                 <div className={classnames('monthly-details-section bg-white text-deep-blue', cardClassName)}>
                     <Sparkle className={classnames('absolute z-10 -top-8 left-8 rotate-20 w-16')} />
-                    <h3 className={classnames('font-fraunces font-wonky font-bold text-2xl md:text-3xl')}>
+                    <h3 className={classnames('font-fraunces font-wonky font-bold text-xl md:text-3xl')}>
                         Maintenance
                     </h3>
                     <div className={classnames('flex flex-wrap items-baseline gap-x-3 mt-4')}>
@@ -60,7 +60,7 @@ export const ServiceDetailsSectionDesktop = () => {
                             'whitespace-nowrap font-bold uppercase tracking-wider text-sm'
                         )}>Starting At</p>
                         <p className={classnames('text-rexine-blue', priceClassName)}>
-                            $199<span className={classnames('text-2xl md:text-3xl whitespace-nowrap')}>/4 weeks</span>
+                            $199<span className={classnames('text-xl md:text-3xl whitespace-nowrap')}>/4 weeks</span>
                         </p>
                     </div>
                     <p className={classnames('mt-2 italic text-sm md:text-base text-medium-blue')}>
@@ -85,7 +85,7 @@ export const ServiceDetailsSectionDesktop = () => {
                     cardClassName
                 )}>
                     <Sun className={classnames('absolute z-10 -top-8 left-8 rotate-20 w-16')} />
-                    <h3 className={classnames('font-fraunces font-wonky font-bold text-2xl md:text-3xl')}>
+                    <h3 className={classnames('font-fraunces font-wonky font-bold text-xl md:text-3xl')}>
                         Full Cleaning
                     </h3>
                     <p className={classnames('mt-4 text-rexine-blue', priceClassName)}>$549</p>

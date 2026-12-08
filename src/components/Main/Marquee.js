@@ -47,7 +47,7 @@ export const Marquee = () => {
       <div className={classnames(
         'overflow-hidden py-4',
         'border-y-4 border-deep-blue bg-rexine-blue',
-        'text-white font-fraunces font-wonky text-2xl md:text-3xl'
+        'text-white font-fraunces font-wonky text-xl md:text-3xl'
       )}>
         {/* Screen readers get the tagline once; the scrolling copies are visual only */}
         <p className={classnames('sr-only')}>{tagline}</p>

@@ -65,7 +65,7 @@ export const WhatToExpectSection = () => {
                             )}>
                                 {i + 1}
                             </span>
-                            <h3 className={classnames('font-fraunces font-wonky font-bold text-2xl text-left')}>
+                            <h3 className={classnames('font-fraunces font-wonky font-bold text-xl md:text-2xl text-left')}>
                                 {title}
                             </h3>
                             <ChevronIcon />

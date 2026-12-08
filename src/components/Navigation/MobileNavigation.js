@@ -76,7 +76,7 @@ export const MobileNavigation = () => {
           <nav aria-label="Main" className={classnames(
             'flex flex-col gap-2 px-6 sm:px-12 pt-4 pb-8',
             'border-b-4 border-deep-blue bg-rexine-blue',
-            'font-fraunces text-2xl text-white'
+            'font-fraunces text-xl text-white'
           )}>
             {menuLinks.map(({ title, url }) => {
               const isActive = pathname === url;
@@ -105,7 +105,7 @@ export const MobileNavigation = () => {
               className={classnames(
                 'mt-4 px-5 py-3',
                 'rounded-full border-4 border-deep-blue bg-pop-sky hover:bg-pop-aqua',
-                'text-center font-mulish font-extrabold uppercase tracking-wider text-lg text-deep-blue'
+                'text-center font-mulish font-extrabold uppercase tracking-wider text-base text-deep-blue'
               )}
             >
               Call or Text Us Today!
