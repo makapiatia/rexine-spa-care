@@ -42,7 +42,7 @@ Built into Next.js and also used:
   "wonky" style) and **Mulish** (body text, buttons and labels).
 - **`next/image`** serves responsive, optimized photos and brand logos.
 - **Page metadata** in `src/app` gives every page its own title, description and link preview image.
-- **[FormSubmit](https://formsubmit.co)** delivers contact form messages by email, so the site needs no backend.
+- **[Web3Forms](https://web3forms.com)** delivers contact form messages by email, so the site needs no backend.
 
 ---
 

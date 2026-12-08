@@ -7,8 +7,9 @@ import { ContactButtons } from '../Services/servicePageStyles';
 import { Bubbles, HoverBubbles, Sparkle } from '../Stickers';
 import { ServiceArea } from './ServiceArea';
 
-// After activating the form, the email can be swapped for the random string FormSubmit provides
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/info@rexinespacare.com';
+const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+// Web3Forms access keys are public by design: they only let the form send to the inbox set up in Web3Forms
+const WEB3FORMS_ACCESS_KEY = '005a3acd-3c58-4b94-84b1-cab1913bd94d';
 
 const validate = (values) => {
     const errors = {};
@@ -152,8 +153,7 @@ export const Contact = () => {
             });
             const data = await response.json();
 
-            // FormSubmit returns success as the string "true"
-            if (!response.ok || String(data.success) !== 'true') {
+            if (!response.ok || !data.success) {
                 throw new Error(data.message);
             }
             setState({ submitting: false, succeeded: true, error: null });
@@ -197,8 +197,11 @@ export const Contact = () => {
                 cardClassName
             )} onSubmit={handleSubmit} noValidate>
                 <Sparkle className={classnames('absolute z-10 -top-8 left-8 rotate-20 w-16')} />
-                <input type="hidden" name="_subject" value="New Rexine Spa Care inquiry" />
-                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
+                <input type="hidden" name="subject" value="New Rexine Spa Care inquiry" />
+                <input type="hidden" name="from_name" value="Rexine Spa Care website" />
+                {/* Spam trap: hidden from visitors and screen readers, so only bots check it */}
+                <input type="checkbox" name="botcheck" className={classnames('hidden')} tabIndex={-1} aria-hidden="true" />
                 <h2 className={headingClassName}>Get In Touch</h2>
                 <p className={classnames('mt-2 font-mulish text-medium-blue')}>
                     Fill out the form and we'll reach out to you.
